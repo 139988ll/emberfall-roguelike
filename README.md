@@ -1,3 +1,8 @@
+![badge](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
+![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/139988ll/emberfall-roguelike/rank.svg)
+![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/139988ll/emberfall-roguelike/reward.svg)
+Bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
+
 # Emberfall — Roguelike Deckbuilder
 
 A complete, offline, single-file browser roguelike deckbuilder in the spirit of Slay the Spire.
@@ -25,6 +30,7 @@ No build step, no dependencies, no network: just open `index.html` in any modern
 Single `index.html` with inline CSS/JS (~45 KB). Works fully offline from `file://`.
 
 ## Controls & Seeds
+
 - Fixed 1280×720 stage (scales down to fit smaller windows, minimum design size 1024×640), runs offline in a desktop browser — just open `index.html`.
 - Seeded runs: open `index.html?seed=emberfall` — the same seed always produces the same map, enemies, rewards and shuffles. Without a seed, one is generated and written into the URL so the run can be shared/replayed.
 - Keyboard: `1`–`9`, `0` play the corresponding card in hand (also selects characters/nodes/rewards), `E` ends the turn, `Enter` confirms (ends turn in battle, otherwise activates the primary button).
