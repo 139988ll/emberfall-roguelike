@@ -1,7 +1,7 @@
-![badge](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
+[![badge](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 ![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/139988ll/emberfall-roguelike/rank.svg)
 ![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/139988ll/emberfall-roguelike/reward.svg)
-Bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
+[Bounty on make.fun](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
 
 # Emberfall — Roguelike Deckbuilder
 
